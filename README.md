@@ -12,7 +12,7 @@ The experiment uses a separate whitening heuristic. On English-to-German tagging
 
 ## Can eight trials replace 105?
 
-The study introduced in [v1.1.0](https://github.com/Myles-Li/adam-subspace-limits/releases/tag/v1.1.0) tests two shortlists for full-network Adam fine-tuning with PCA scaling. Both lists were fixed before training on three new transfers. A validation split on each new task still selects the final setting. The numbers are mean new-task test accuracies over five separately pretrained data blocks per transfer.
+The study introduced in [v1.1.0](https://github.com/Myles-AI-Research/adam-subspace-limits/releases/tag/v1.1.0) tests two shortlists for full-network Adam fine-tuning with PCA scaling. Both lists were fixed before training on three new transfers. A validation split on each new task still selects the final setting. The numbers are mean new-task test accuracies over five separately pretrained data blocks per transfer.
 
 | Transfer | Fixed eight | Eight learned from earlier validation results | All 105 |
 |---|---:|---:|---:|
@@ -66,7 +66,7 @@ The general principal vector decomposition, orthogonal extension to unused old d
 
 ## Rebuild the paper
 
-Version 1.1.1 typesets the same study as an independent JMLR-style preprint. The results, measurements, five Lean modules and proof boundaries are unchanged. The [LaTeX source](paper.tex) builds [the current PDF](paper.pdf). The [earlier source](paper.typ) is retained as an input to the table check. Its matching [v1.1.0 PDF](https://github.com/Myles-Li/adam-subspace-limits/blob/v1.1.0/paper.pdf) remains available.
+Version 1.1.1 typesets the same study as an independent JMLR-style preprint. The results, measurements, five Lean modules and proof boundaries are unchanged. The [LaTeX source](paper.tex) builds [the current PDF](paper.pdf). The [earlier source](paper.typ) is retained as an input to the table check. Its matching [v1.1.0 PDF](https://github.com/Myles-AI-Research/adam-subspace-limits/blob/v1.1.0/paper.pdf) remains available.
 
 Use Python 3.11 or later, Tectonic 0.17.0 on PATH and the [pinned official style](BUILD.md). In an isolated environment, from this directory run
 
@@ -163,7 +163,7 @@ Run `python -B half.py pack hlogs` only in a separate working copy. It writes a 
 
 ## Credit and reuse
 
-For reuse, cite *When can a change of basis protect old outputs under Adam?*, [v1.1.1](https://github.com/Myles-Li/adam-subspace-limits/tree/v1.1.1), link to the applicable license and identify any changes. Retain the notices and prior-work links. This project used OpenAI Codex for research, programming, proofs, experiments and writing.
+For reuse, cite *When can a change of basis protect old outputs under Adam?*, [v1.1.1](https://github.com/Myles-AI-Research/adam-subspace-limits/tree/v1.1.1), link to the applicable license and identify any changes. Retain the notices and prior-work links. This project used OpenAI Codex for research, programming, proofs, experiments and writing.
 
 * Original research code, Lean sources, build configuration and code snippets are offered under the [MIT license](LICENSE). The preprint helpers `build.py` and `check_pdf.py` and the blank template used to start the manuscript retain their [separate MIT notice](STYLE-LICENSE). Keep the applicable copyright and permission notices. The official JMLR style is an external dependency with its own upstream notices. The dependency manifest is build metadata referring to external projects.
 * Original paper text, source, tables, Markdown and any original compilation rights in the aggregate measurements are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Plain facts and hashes carry no additional restriction from us.
