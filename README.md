@@ -1,5 +1,7 @@
 # When can a change of basis protect old outputs under Adam?
 
+[简体中文](README.zh.md)
+
 Imagine adding a new language to a tagger. Before training, you can change two adjacent matrices so their product stays exactly the same. The tagger starts with identical predictions. Will learning in the new coordinates preserve what it already knows?
 
 For a **frozen representation and a linear readout**, the answer for all possible gradient histories can be computed from subspace angles. In the ideal sign limit, a direction with squared principal sine exactly one half needs three coordinates. Move just above that threshold and two suffice. With a positive Adam stabilizer the test changes. A second result gives the least possible worst relative interference for a required first-step gain.
